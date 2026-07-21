@@ -1,4 +1,4 @@
-# AI Impact League
+# AI Impact Hackathon
 
 Six-page static website project.
 
